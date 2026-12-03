@@ -17,10 +17,10 @@ I also work as a **Team Leader** and speak **English and Portuguese**.
 
 ## Skills / Tools
 
-Python, Bash, Linux, Git/GitHub, Scapy, TCP/IP, PCAP analysis, Tkinter, pytest and GitHub Actions. These are tools and concepts I've used in my public projects.
+Python, Bash, Linux, Git/GitHub, Scapy, TCP/IP, PCAP analysis, Tkinter, pytest and GitHub Actions.
 
 ## Links
 
 - **LinkedIn:** [jason-santos-ritchie](https://www.linkedin.com/in/jason-santos-ritchie/)
 
-[Test runs](EVIDENCE_STATUS.md) · [CTF write-up templates](ctf-writeups/README.md)
+[Project CI](PROJECT_CI.md)
