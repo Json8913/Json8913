@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Jason Santos Ritchie, Cybersecurity undergraduate</title>
+<desc id="desc">Minimal charcoal banner with refined typography and a discreet terminal-inspired motif.</desc>
+<rect width="1200" height="280" rx="14" fill="#0c0f12"/>
+<rect x="0" y="0" width="1200" height="3" fill="#c2d8d2"/>
+<g fill="none" stroke="#20282c" stroke-width="1">
+<path d="M60 52H1140M60 225H1140"/>
+<path d="M834 52V225"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="63" y="90" fill="#91b9aa" font-size="13" font-weight="700" letter-spacing="3">CYBERSECURITY / PORTFOLIO</text>
+<text x="60" y="155" fill="#f4f5f4" font-size="51" font-weight="700" letter-spacing="-1.5">Jason Santos Ritchie</text>
+<text x="63" y="194" fill="#a8afb1" font-size="19">Cybersecurity undergraduate</text>
+<text x="63" y="254" fill="#707e81" font-size="13" letter-spacing="2">NETWORKS   ·   DETECTION   ·   INCIDENT RESPONSE</text>
+</g>
+<g font-family="Consolas,Menlo,monospace" font-size="15">
+<rect x="864" y="79" width="274" height="117" rx="9" fill="#12191b" stroke="#263439"/>
+<circle cx="885" cy="99" r="3.5" fill="#7f9690"/><circle cx="899" cy="99" r="3.5" fill="#38494a"/><circle cx="913" cy="99" r="3.5" fill="#38494a"/>
+<path d="M864 116H1138" stroke="#263439"/>
+<text x="885" y="144" fill="#83bba4">$ whoami</text>
+<text x="885" y="169" fill="#e1e8e4">json8913</text>
+<rect x="979" y="155" width="8" height="17" fill="#91b9aa"/>
+</g>
+</svg>
