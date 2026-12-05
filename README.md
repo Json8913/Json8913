@@ -1,26 +1,18 @@
 # Jason Santos Ritchie
 
-Cybersecurity undergraduate based in Sydney, Australia. I'm interested in SOC work, incident response and digital forensics.
-
-I also work as a **Team Leader** and speak **English and Portuguese**.
+I study cybersecurity at Western Sydney University. I'm interested in SOC work, incident response and digital forensics. I work as a Team Leader at Yo-Chi and speak English and Portuguese.
 
 ## Projects
 
-- [Lab IDS](https://github.com/Json8913/lab-ids): Checks saved packet captures for possible TCP SYN scans
-- [PCAP Traffic Analyzer](https://github.com/Json8913/pcap-traffic-analyzer): Summarises packets, protocols, endpoints and DNS queries
-- [Tiny Honeypot](https://github.com/Json8913/tiny-honeypot): Small local HTTP decoy that logs basic request activity
-- [Ubuntu Home Lab Security](https://github.com/Json8913/ubuntu-homelab-security): Linux security checks and documented hardening/network lab exercises
-- [Firewall Simulator](https://github.com/Json8913/firewall-simulator): Tests how ordered firewall rules allow or deny sample traffic
-- [Port Scanner](https://github.com/Json8913/port-scanner): TCP connect scanner for authorised local/private networks
-- [TOTP Generator](https://github.com/Json8913/totp-generator): Offline one-time code generator with RFC 6238 tests
-- [Linux Security Snapshot](https://github.com/Json8913/linux-security-snapshot): Read-only Bash script to collect basic Linux host information
+- [Lab IDS](https://github.com/Json8913/lab-ids) — Flags possible TCP SYN scans in saved packet captures.
+- [PCAP Traffic Analyzer](https://github.com/Json8913/pcap-traffic-analyzer) — Shows which hosts, protocols and DNS queries appear in a capture.
+- [Tiny Honeypot](https://github.com/Json8913/tiny-honeypot) — Runs a local HTTP decoy and logs incoming requests.
+- [Ubuntu Home Lab Security](https://github.com/Json8913/ubuntu-homelab-security) — My notes on hardening Ubuntu and a Bash script for checking host security.
+- [Firewall Simulator](https://github.com/Json8913/firewall-simulator) — Shows how firewall rule order affects which packets get through.
+- [Port Scanner](https://github.com/Json8913/port-scanner) — Checks for open TCP ports on authorised lab hosts.
+- [TOTP Generator](https://github.com/Json8913/totp-generator) — Generates one-time codes offline and checks them against RFC 6238 test vectors.
+- [Linux Security Snapshot](https://github.com/Json8913/linux-security-snapshot) — Collects basic Linux host information with a read-only Bash script.
 
-## Skills / Tools
+**Tools I use** · Python, Bash, Linux, Git, Scapy, pytest and GitHub Actions
 
-Python, Bash, Linux, Git/GitHub, Scapy, TCP/IP, PCAP analysis, Tkinter, pytest and GitHub Actions.
-
-## Links
-
-- **LinkedIn:** [jason-santos-ritchie](https://www.linkedin.com/in/jason-santos-ritchie/)
-
-[Project CI](PROJECT_CI.md)
+[LinkedIn](https://www.linkedin.com/in/jason-santos-ritchie/) · [Project CI](PROJECT_CI.md)
