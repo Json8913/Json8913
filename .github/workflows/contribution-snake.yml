@@ -20,6 +20,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
       - name: Draw the contribution grid
         uses: Platane/snk/svg-only@v3
         with:
@@ -29,6 +33,9 @@ jobs:
             dist/snake-dark.svg?palette=github-dark&color_snake=%23a371f7
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Add snake growth and reset
+        run: python3 .github/scripts/grow_snake.py dist/snake.svg dist/snake-dark.svg
 
       - name: Publish the SVGs
         uses: peaceiris/actions-gh-pages@v4
