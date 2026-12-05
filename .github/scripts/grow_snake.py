@@ -26,6 +26,7 @@ def grow_snake(svg):
     # The first movement is one grid square. Each tail segment follows a step later.
     step = min(time for time in path if time > 0)
     reset = max(path)
+    duration = re.search(r"\.s\{[^}]*?(\d+ms)", svg)[1]
     css = []
     tail = []
     for length, meal in enumerate(meals[:MAX_LENGTH - len(body)], start=len(body)):
@@ -40,8 +41,8 @@ def grow_snake(svg):
             f"@keyframes {name}{{0%{{{path[0]}}}{frames}}}",
             f"@keyframes {name}Visible{{0%{{opacity:0}}"
             f"{meal}%{{opacity:1}}{reset}%,100%{{opacity:0}}}}",
-            f".s.{name}{{opacity:0;animation-name:{name},{name}Visible;"
-            "animation-timing-function:linear,steps(1,end)}",
+            f".s.{name}{{opacity:0;animation:{name} {duration} linear infinite,"
+            f"{name}Visible {duration} steps(1,end) infinite}}",
         ])
         tail.append(body[-1].replace('class="s s3"', f'class="s {name}"'))
     grown = (
