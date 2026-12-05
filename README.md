@@ -16,3 +16,8 @@ I study cybersecurity at Western Sydney University. I'm interested in SOC work, 
 **Tools I use** · Python, Bash, Linux, Git, Scapy, pytest and GitHub Actions
 
 [LinkedIn](https://www.linkedin.com/in/jason-santos-ritchie/) · [Project CI](PROJECT_CI.md)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Json8913/Json8913/snake/snake-dark.svg">
+  <img alt="An animated snake moving through my GitHub contributions" src="https://raw.githubusercontent.com/Json8913/Json8913/snake/snake.svg">
+</picture>
