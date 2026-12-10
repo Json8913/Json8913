@@ -6,13 +6,18 @@ import sys
 MAX_LENGTH = 12
 
 
+def remove_progress_bars(svg):
+    """Remove the horizontal growth bars emitted by the contribution renderer."""
+    return re.sub(r'<rect class="u u\d+"[^>]*/>', "", svg)
+
+
 def grow_snake(svg):
     meals = sorted(
         float(time)
         for time in re.findall(r"@keyframes c\d+\{[\d.]+%\{[^{}]+\}([\d.]+)%,100%\{", svg)
     )
     if not meals:
-        return svg
+        return remove_progress_bars(svg)
 
     head = re.search(r"@keyframes s0\{((?:[^{}]+\{[^{}]+\})+)\}", svg)
     body = re.findall(r'<rect class="s s\d+"[^>]*/>', svg)
@@ -52,7 +57,7 @@ def grow_snake(svg):
     # Start a fresh round shortly after the final square disappears.
     cutoff = min(reset, meals[-1] + 7)
     if cutoff == reset:
-        return grown
+        return remove_progress_bars(grown)
 
     def shorten(match):
         frames = {}
@@ -79,9 +84,9 @@ def grow_snake(svg):
         return f"@keyframes {match[1]}{{{rules}}}"
 
     grown = re.sub(r"@keyframes (\w+)\{((?:[^{}]+\{[^{}]+\})+)\}", shorten, grown)
-    return re.sub(
+    return remove_progress_bars(re.sub(
         r"(\d+)ms", lambda match: f"{round(int(match[1]) * cutoff / 100)}ms", grown
-    )
+    ))
 
 
 if __name__ == "__main__":

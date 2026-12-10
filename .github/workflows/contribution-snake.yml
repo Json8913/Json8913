@@ -3,7 +3,9 @@ name: Contribution snake
 on:
   push:
     branches: [main]
-    paths: [.github/workflows/contribution-snake.yml]
+    paths:
+      - .github/workflows/contribution-snake.yml
+      - .github/scripts/grow_snake.py
   schedule:
     - cron: '23 2 * * *'
   workflow_dispatch:
