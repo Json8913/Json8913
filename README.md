@@ -1,7 +1,5 @@
 # Jason Santos Ritchie
 
-I study cybersecurity at Western Sydney University. I'm interested in SOC work, incident response and digital forensics. I work as a Team Leader at Yo-Chi and speak English and Portuguese.
-
 ## Projects
 
 - [Lab IDS](https://github.com/Json8913/lab-ids) — Flags possible TCP SYN scans in saved packet captures. [![lab-ids checks](https://github.com/Json8913/lab-ids/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Json8913/lab-ids/actions/workflows/checks.yml)
