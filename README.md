@@ -1,5 +1,7 @@
 # Jason Santos Ritchie
 
+Cybersecurity student at Western Sydney University.
+
 ## Projects
 
 - [Lab IDS](https://github.com/Json8913/lab-ids) — Flags possible TCP SYN scans in saved packet captures. [![lab-ids checks](https://github.com/Json8913/lab-ids/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Json8913/lab-ids/actions/workflows/checks.yml)
