@@ -1,10 +1,14 @@
 # Project checks
 
-- [lab-ids](https://github.com/Json8913/lab-ids/actions/workflows/checks.yml)
-- [pcap-traffic-analyzer](https://github.com/Json8913/pcap-traffic-analyzer/actions/workflows/checks.yml)
-- [firewall-simulator](https://github.com/Json8913/firewall-simulator/actions/workflows/checks.yml)
-- [port-scanner](https://github.com/Json8913/port-scanner/actions/workflows/checks.yml)
-- [tiny-honeypot](https://github.com/Json8913/tiny-honeypot/actions/workflows/tests.yml)
-- [totp-generator](https://github.com/Json8913/totp-generator/actions/workflows/tests.yml)
-- [linux-security-snapshot](https://github.com/Json8913/linux-security-snapshot/actions/workflows/tests.yml)
-- [ubuntu-homelab-security](https://github.com/Json8913/ubuntu-homelab-security/actions/workflows/ubuntu-baseline-demo.yml)
+Live GitHub Actions status for the public portfolio, using the default `main` branch. Select a badge to see the workflow runs and logs. A passing CI run verifies only the checks in that workflow, not a full security audit.
+
+| Project | Workflow status |
+| --- | --- |
+| [lab-ids](https://github.com/Json8913/lab-ids) | [![Tests](https://github.com/Json8913/lab-ids/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Json8913/lab-ids/actions/workflows/checks.yml) [![Detection rules](https://github.com/Json8913/lab-ids/actions/workflows/detection-rules.yml/badge.svg?branch=main)](https://github.com/Json8913/lab-ids/actions/workflows/detection-rules.yml) [![SIEM lab](https://github.com/Json8913/lab-ids/actions/workflows/wazuh-lab-static.yml/badge.svg?branch=main)](https://github.com/Json8913/lab-ids/actions/workflows/wazuh-lab-static.yml) |
+| [pcap-traffic-analyzer](https://github.com/Json8913/pcap-traffic-analyzer) | [![Tests](https://github.com/Json8913/pcap-traffic-analyzer/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Json8913/pcap-traffic-analyzer/actions/workflows/checks.yml) |
+| [tiny-honeypot](https://github.com/Json8913/tiny-honeypot) | [![Tests](https://github.com/Json8913/tiny-honeypot/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Json8913/tiny-honeypot/actions/workflows/tests.yml) |
+| [ubuntu-homelab-security](https://github.com/Json8913/ubuntu-homelab-security) | [![Baseline demo](https://github.com/Json8913/ubuntu-homelab-security/actions/workflows/ubuntu-baseline-demo.yml/badge.svg?branch=main)](https://github.com/Json8913/ubuntu-homelab-security/actions/workflows/ubuntu-baseline-demo.yml) [![Hardening checks](https://github.com/Json8913/ubuntu-homelab-security/actions/workflows/hardening-static.yml/badge.svg?branch=main)](https://github.com/Json8913/ubuntu-homelab-security/actions/workflows/hardening-static.yml) [![Segmentation checks](https://github.com/Json8913/ubuntu-homelab-security/actions/workflows/network-segmentation-static.yml/badge.svg?branch=main)](https://github.com/Json8913/ubuntu-homelab-security/actions/workflows/network-segmentation-static.yml) |
+| [firewall-simulator](https://github.com/Json8913/firewall-simulator) | [![Tests](https://github.com/Json8913/firewall-simulator/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Json8913/firewall-simulator/actions/workflows/checks.yml) |
+| [port-scanner](https://github.com/Json8913/port-scanner) | [![Tests](https://github.com/Json8913/port-scanner/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Json8913/port-scanner/actions/workflows/checks.yml) |
+| [totp-generator](https://github.com/Json8913/totp-generator) | [![Tests](https://github.com/Json8913/totp-generator/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Json8913/totp-generator/actions/workflows/tests.yml) |
+| [linux-security-snapshot](https://github.com/Json8913/linux-security-snapshot) | [![Tests](https://github.com/Json8913/linux-security-snapshot/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Json8913/linux-security-snapshot/actions/workflows/tests.yml) |
